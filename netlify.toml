@@ -1,0 +1,11 @@
+# Netlify configuration for ambeence.com. The site is plain static files at the
+# repository root: no build step.
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "no-referrer"

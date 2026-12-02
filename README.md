@@ -1,6 +1,6 @@
 # ambeence.com
 
-The public website for Ambeence: a landing page and the privacy policy. Published to
-GitHub Pages by `.github/workflows/pages.yml` on every push to `main`.
+The public website for Ambeence: a landing page and the privacy policy. Plain static
+files, hosted on Netlify, which deploys every push to `main` (see `netlify.toml`).
 
 The Ambeence app itself is developed in a separate, private repository.
