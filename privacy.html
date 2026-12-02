@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ambeence privacy policy</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="doc">
+<nav class="plain"><a class="brand" href="/"><img src="favicon.svg" alt="" width="28" height="28"> Ambeence</a></nav>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="muted">Last updated 2 December 2026</p>
+
+  <h2>The short version</h2>
+  <p>Ambeence listens for phrases and plays songs. It does not record, store, upload or share anything you say. It has no account system, no analytics and no advertising.</p>
+
+  <h2>Microphone</h2>
+  <p>Ambeence needs the microphone to hear phrases. Speech is recognised <strong>on your device</strong> by a speech model bundled with the app. Audio is processed in memory and discarded. No audio is saved and none is sent anywhere.</p>
+  <p>The recognised words appear on screen while you speak so you can see what the app heard. They are kept only in memory for the current sentence and are not written to storage, logs or any server. When Ambeence reports why a phrase was held back (for example during the cooldown), it shows the catalog phrase it matched, not the sentence around it.</p>
+
+  <h2>What Ambeence stores on your device</h2>
+  <ul>
+    <li>Your settings: chosen genres, cooldown, clip length, volume and the switches in Settings.</li>
+    <li>Songs you have hearted: title, artist, where the song came from and its artwork address. Never the words that triggered them.</li>
+    <li>If you link Spotify: the sign-in tokens Spotify issues, kept in the device's encrypted storage so you do not have to sign in again. Unlink in Settings to delete them.</li>
+  </ul>
+  <p>Nothing is stored in the cloud by Ambeence. Uninstalling the app removes all of the above.</p>
+
+  <h2>What leaves your device</h2>
+  <ul>
+    <li><strong>Song lookups.</strong> When a phrase matches, Ambeence sends the matched song's title and artist (and nothing else) to the music service that will play it: Apple's iTunes Search API for previews, or Spotify's Web API if you linked an account. Those services see your IP address like any website does and apply their own privacy policies.</li>
+    <li><strong>Free-speech matching.</strong> If "Match songs beyond the phrase list" is on, short word groups from a sentence (two to four words) are looked up as possible song titles or artist names in the iTunes catalog. Only those word groups are sent, a few per sentence; they are not stored by Ambeence. Turn the switch off to stop these lookups.</li>
+    <li><strong>Artwork.</strong> Album art is fetched from the music service's image address to show on screen and on the lock screen.</li>
+  </ul>
+  <p>Recognising sung lines works entirely inside the app, against a compact index built into it when the app is made. No speech is sent anywhere for this.</p>
+
+  <h2>Background listening</h2>
+  <p>While Listen is on, Android shows a persistent "Ambeence is listening" notification and the app keeps running with the screen off so it can hear and play. Tap Stop in the app to end it. While a song plays, the lock screen shows the song with pause and stop controls; only the song's title, artist, artwork and position are shared with the system for that.</p>
+
+  <h2>Other apps' audio</h2>
+  <p>Ambeence checks whether another app is playing sound or a call is in progress so it can stay quiet and ignore speech from videos and music. This check uses the system's audio state only; Ambeence cannot see what the other app is playing.</p>
+
+  <h2>Children</h2>
+  <p>Ambeence is not directed at children under 13 and collects no personal information from anyone.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be published at ambeence.com/privacy.html with a new date above.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: open an issue at <a href="https://github.com/JugalGandhi/ambeence-site/issues">github.com/JugalGandhi/ambeence-site</a>.</p>
+</main>
+<footer><p><a href="/">Home</a></p></footer>
+</body>
+</html>
